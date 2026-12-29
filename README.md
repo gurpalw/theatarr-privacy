@@ -9,6 +9,7 @@ Theatarr collects nothing about you. It has no accounts, no ads, no analytics an
 ## What stays on your device
 
 - **Server addresses and settings** are saved in the app. They are part of your device's backups, if you make them.
+- **Your subscription,** if you have one: the app saves when it was last paid for or refunded, and until when it is valid. This is part of your device's backups too.
 - **Your services' keys** are saved in the iOS Keychain, on that device only. They don't sync to iCloud, and a backup can't restore them on another device.
 - **A copy of your library** is kept, so that it shows at once and also without your server. It holds what Sonarr and Radarr say about your movies and series, such as titles, tags and the folders they are in. It holds no keys and isn't part of backups.
 - **Posters** of the titles in your library are kept for as long as the title is in it. Other artwork from Sonarr and Radarr is deleted after 30 days, the next time the app starts. iOS or the app can delete pictures sooner to save space. None of them are part of backups.
@@ -24,10 +25,17 @@ Links to other sites and apps, such as IMDb, Rotten Tomatoes, YouTube, Tailscale
 
 If you choose in iOS Settings to share analytics with app developers, Apple may send us crash reports and usage figures. You can turn that off there at any time.
 
+## The subscription
+
+The extra app icons need a subscription, which you buy from Apple in the App Store. Everything else in the app is free. Apple takes the payment and handles your payment details, and we never get those. The app asks iOS for the price and whether your subscription is active, and doesn't send the answer to us or anyone else. Apple keeps its own record of your purchase, and gives us reports on sales that don't say who you are. [Apple's privacy policy](https://www.apple.com/legal/privacy/) covers what Apple does.
+
+**Deleting the app doesn't end the subscription.** Apple keeps charging you until you cancel it: open the App Store, tap your account, then Subscriptions.
+
 ## Deleting your data
 
 - Remove a server in Settings to delete its address, its key, the copy of its library and all saved artwork. Artwork from your other servers is then loaded again. A few choices, such as the folder you last added a title to, stay on your device until you delete the app.
 - Delete the app to delete everything it saved, except keys. iOS can keep those in the Keychain after that. Theatarr deletes any it finds when it is installed and opened again.
+- A subscription goes on after you delete the app. Cancel it in the App Store.
 - Backups you made earlier can still hold server addresses and settings until you delete those backups.
 
 We store nothing from the app, so there is nothing for us to delete.
