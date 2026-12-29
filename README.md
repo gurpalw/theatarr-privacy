@@ -15,7 +15,7 @@ Theatarr collects nothing about you. It has no accounts, no ads, no analytics an
 
 ## What the app connects to
 
-- **Your own servers.** The app sends your keys and requests only to the server addresses you enter. Once a key is saved, it is sent only to the address it was saved for.
+- **Your own servers.** The app sends your keys and requests only to the servers you enter or choose. Once a key is saved, it is sent only to the address it was saved for.
 - **Servers without HTTPS.** If a server doesn't answer over HTTPS, the app can connect without it, but only to a private address, such as 192.168.1.20, or a `.local` name, and only after you agree. The key is then sent unencrypted, so anyone on the same network could read it and control that server. This can happen on other Wi-Fi too, such as in a hotel. The app can't tell which network you are on, so it sends the key to the same address there, and another device could have that address. A VPN can't always prevent that. We recommend HTTPS.
 - **Your local network,** if you ask the app to look for servers there. What it finds is used on your device only.
 - **Picture sites.** Some pictures of titles and people come straight from `image.tmdb.org` or `artworks.thetvdb.com`. As with any website, those sites see your internet address and which pictures you load. They get no key and no server address from the app. Their own policies apply: [TMDB](https://www.themoviedb.org/privacy-policy) and [TheTVDB](https://thetvdb.com/privacy-policy).
