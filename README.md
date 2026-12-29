@@ -34,11 +34,8 @@ The extra app icons need a subscription, which you buy from Apple in the App Sto
 
 - Remove a server in Settings to delete its address, its key, the copy of its library and all saved artwork. Artwork from your other servers is then loaded again. A few choices, such as the folder you last added a title to, stay on your device until you delete the app.
 - Delete the app to delete everything it saved, except keys. iOS can keep those in the Keychain after that. Theatarr deletes any it finds when it is installed and opened again.
-<<<<<<< HEAD
 - A subscription goes on after you delete the app. Cancel it in the App Store.
-=======
 - Backups you made earlier can still hold server addresses and settings until you delete those backups.
->>>>>>> claude/project-thread-9dijhu
 
 We store nothing from the app, so there is nothing for us to delete.
 
