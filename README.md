@@ -1,20 +1,22 @@
 # Theatarr privacy policy
 
-*Last changed: 28 December 2026*
+*Last changed: 29 December 2026*
 
 This is the privacy policy of Theatarr, an iPhone and iPad app for managing your own Sonarr, Radarr, Bazarr, Overseerr and SABnzbd servers.
 
-Theatarr collects nothing about you. It has no accounts, no ads, no analytics and no tracking, and we run no server that it talks to.
+Theatarr collects nothing about you. It has no accounts, no ads, no analytics and no tracking, and we run no server that it talks to. What the app saves, it saves on your own device. We store none of it and can't see it.
 
 ## What stays on your device
 
 - **Server addresses and settings** are saved in the app. They are part of your device's backups, if you make them.
 - **Your services' keys** are saved in the iOS Keychain, on that device only. They don't sync to iCloud, and a backup can't restore them on another device.
-- **Posters and artwork** from Sonarr and Radarr are kept for up to 30 days, outside backups.
+- **A copy of your library** is kept, so that it shows at once and also without your server. It holds what Sonarr and Radarr say about your movies and series, such as titles, tags and the folders they are in. It holds no keys and isn't part of backups.
+- **Posters** of the titles in your library are kept for as long as the title is in it. Other artwork from Sonarr and Radarr is kept for up to 30 days. iOS or the app can delete pictures sooner to save space. None of them are part of backups.
 
 ## What the app connects to
 
 - **Your own servers.** Your addresses, keys and requests go only to the servers you add. A key is sent only to the address it was saved for.
+- **Servers without HTTPS.** If a server doesn't answer over HTTPS, the app can connect without it, but only to a private address, such as 192.168.1.20, or a `.local` name, and only after you agree. The key is then sent unencrypted, so anyone on the same network could read it and control that server. This can happen on other Wi-Fi too, such as in a hotel. The app can't tell which network you are on, so it sends the key to the same address there, and another device could have that address. A VPN can't always prevent that. We recommend HTTPS.
 - **Your local network,** if you ask the app to look for servers there. What it finds is used on your device only.
 - **Picture sites.** Some pictures of titles and people come straight from `image.tmdb.org` or `artworks.thetvdb.com`. As with any website, those sites see your internet address and which pictures you load. They get no key and no server address from the app. Their own policies apply: [TMDB](https://www.themoviedb.org/privacy-policy) and [TheTVDB](https://thetvdb.com/privacy-policy).
 
@@ -24,8 +26,8 @@ If you choose in iOS Settings to share analytics with app developers, Apple may 
 
 ## Deleting your data
 
-- Remove a server in Settings to delete its address, its key and all saved artwork.
-- Delete the app to delete its settings and artwork. iOS can keep keys in the Keychain after that. Theatarr deletes any it finds when it is installed and opened again.
+- Remove a server in Settings to delete its address, its key, the copy of its library and all saved artwork. Artwork from your other servers is then loaded again.
+- Delete the app to delete everything it saved, except keys. iOS can keep those in the Keychain after that. Theatarr deletes any it finds when it is installed and opened again.
 
 We hold no data about you, so there is nothing for us to delete.
 
