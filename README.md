@@ -24,10 +24,17 @@ Links to other sites and apps, such as IMDb, Rotten Tomatoes, YouTube, Tailscale
 
 If you choose in iOS Settings to share analytics with app developers, Apple may send us crash reports and usage figures. You can turn that off there at any time.
 
+## The subscription
+
+The extra app icons need a subscription, which you buy from Apple in the App Store. Everything else in the app is free. Apple takes the payment and handles your payment details, and we never get those. The app asks iOS for the price and whether your subscription is active, and remembers that only on your device. Apple gives us reports on sales that don't say who you are. [Apple's privacy policy](https://www.apple.com/legal/privacy/) covers what Apple does.
+
+**Deleting the app doesn't end the subscription.** Apple keeps charging you until you cancel it: open the App Store, tap your account, then Subscriptions.
+
 ## Deleting your data
 
 - Remove a server in Settings to delete its address, its key, the copy of its library and all saved artwork. Artwork from your other servers is then loaded again.
 - Delete the app to delete everything it saved, except keys. iOS can keep those in the Keychain after that. Theatarr deletes any it finds when it is installed and opened again.
+- A subscription goes on after you delete the app. Cancel it in the App Store.
 
 We hold no data about you, so there is nothing for us to delete.
 
