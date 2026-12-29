@@ -9,6 +9,7 @@ Theatarr collects nothing about you. It has no accounts, no ads, no analytics an
 ## What stays on your device
 
 - **Server addresses and settings** are saved in the app. They are part of your device's backups, if you make them.
+- **Your subscription,** if you have one: the app saves when it was last paid for or refunded, and until when it is valid. This is part of your device's backups too.
 - **Your services' keys** are saved in the iOS Keychain, on that device only. They don't sync to iCloud, and a backup can't restore them on another device.
 - **A copy of your library** is kept, so that it shows at once and also without your server. It holds what Sonarr and Radarr say about your movies and series, such as titles, tags and the folders they are in. It holds no keys and isn't part of backups.
 - **Posters** of the titles in your library are kept for as long as the title is in it. Other artwork from Sonarr and Radarr is deleted after 30 days, the next time the app starts. iOS or the app can delete pictures sooner to save space. None of them are part of backups.
