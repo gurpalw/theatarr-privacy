@@ -14,6 +14,7 @@ Theatarr collects nothing about you. It has no accounts, no ads, no analytics an
 - **Codes for a login page in front of a server,** such as Cloudflare Access, if you enter any: the app saves them, with the names of their headers, in the iOS Keychain in the same way as the keys.
 - **A copy of your library** is kept, so that it shows at once and also without your server. It holds what Sonarr and Radarr say about your movies and series, such as titles, tags and the folders they are in. It holds no keys and isn't part of backups.
 - **Posters** of the titles in your library are kept for as long as the title is in it. Other artwork from Sonarr and Radarr is deleted after 30 days, the next time the app starts. iOS or the app can delete pictures sooner to save space. None of them are part of backups.
+- **Titles in your device's search.** Unless you turn this off in Settings, the app gives iOS the titles in your library, each with its year, whether it is a movie or a series, and a small poster, so that you can find them in the search of your iPhone or iPad. This stays on your device, and holds no keys and no server addresses. Turning it off, or removing a server or title, takes them out again.
 
 ## What the app connects to
 
