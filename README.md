@@ -1,6 +1,6 @@
 # Theatarr privacy policy
 
-*Last changed: 31 December 2026*
+*Last changed: 2 January 2027*
 
 This is the privacy policy of Theatarr, an iPhone and iPad app for managing your own Sonarr, Radarr, Bazarr, Overseerr (or Seerr) and SABnzbd servers.
 
@@ -9,7 +9,6 @@ Theatarr collects nothing about you. It has no accounts, no ads, no analytics an
 ## What the app saves
 
 - **Server addresses, the names you give servers, and settings** are saved in the app. They are part of your device's backups, if you make them.
-- **Your subscription,** if you have one: the app saves when it was last paid for or refunded, and until when it is valid. This is part of your device's backups too.
 - **Your services' keys** are saved in the iOS Keychain, on that device only. A backup can't restore them on another device. If you share your servers, there is also a copy in your iCloud Keychain.
 - **Codes for a login page in front of a server,** such as Cloudflare Access, if you enter any: the app saves them, with the names of their headers, in the iOS Keychain in the same way as the keys.
 - **Servers that you share with your other devices.** If you turn this on, the app puts a copy of each server in your iCloud Keychain: its address, its name, its key, any codes for its login page, and that you agreed to connect without HTTPS, if you did. iCloud Keychain is end-to-end encrypted, so neither Apple nor we can read it. Theatarr on your other devices with the same Apple Account uses these copies, and then connects to the same addresses with the same keys. If you had servers before this was possible, nothing is copied until you choose "Share them". In a new setup, the switch is on, and nothing is copied before you finish setup or use the servers it found. You can turn it off in Settings at any time. If iCloud Keychain is off on your device, nothing leaves it.
@@ -35,20 +34,11 @@ Links to other sites and apps, such as IMDb, Rotten Tomatoes, YouTube, Tailscale
 - **From the App Store:** if you choose in iOS Settings to share analytics with app developers, Apple may send us crash reports and usage figures. You can turn that off there at any time.
 - **From TestFlight:** Apple always shares crash reports and usage figures of test versions with us, such as how often you opened the app. They can come with your name and email address, unless you joined through a public link. If you send feedback, we get that too, with any screenshot you add and details about your device. A screenshot can show your titles and server names, so look at it before you send it. To stop this, stop testing Theatarr in the TestFlight app. [Apple's page on TestFlight](https://www.apple.com/legal/privacy/data/en/test-flight/) says more.
 
-## The subscription
-
-The app has no subscription yet. This part is about one that is planned.
-
-The extra app icons will need a subscription, which you buy from Apple in the App Store. Everything else in the app is free. Apple takes the payment and handles your payment details, and we never get those. The app asks iOS for the price and whether your subscription is active, and doesn't send the answer to us or anyone else. Apple keeps its own record of your purchase, and gives us reports on sales that don't say who you are. [Apple's privacy policy](https://www.apple.com/legal/privacy/) covers what Apple does.
-
-**Deleting the app doesn't end the subscription.** Apple keeps charging you until you cancel it: open the App Store, tap your account, then Subscriptions.
-
 ## Deleting your data
 
 - Remove a server in Settings to delete its address, its key and any codes for its login page, the copy of its library and all saved artwork. Artwork from your other servers is then loaded again. Changing a server's address does the same for the old address. A few choices, such as the folder you last added a title to, stay on your device until you delete the app. The widgets' copy of that server goes at the same time.
 - While you share servers, removing one in Settings also removes it, its key and its codes from iCloud and from your other devices that share servers, the next time you open Theatarr there. A device that has a different key for the same address keeps its own, because that can be another server. A note stays in your iCloud Keychain that says a server was removed. It holds no address, name or key.
 - Delete the app to delete everything it saved, except keys and codes for login pages. iOS can keep those in the Keychain after that. Theatarr deletes any it finds when it is installed and opened again. Copies of shared servers stay in your iCloud Keychain, so that your other devices keep them. To delete those, turn off "Share servers" in Settings and choose "Stop and delete from iCloud" before you delete the app. If another device still shares servers, it can put a copy there again when you change a server.
-- A subscription goes on after you delete the app. Cancel it in the App Store.
 - Backups you made earlier can still hold server addresses and settings until you delete those backups.
 
 We store nothing from the app ourselves. Apple keeps the crash reports and the TestFlight feedback that it shares with us.
